@@ -28,4 +28,4 @@ npx skills add joeeeeey/visual-brief --skill visual-brief --agent '*' --yes
 
 没有指定渠道时，默认生成本地 HTML 预览。未经确认不发送、上传或发布，浏览器登录状态和私有数据不进入仓库。
 
-[英文案例](https://joeeeeey.github.io/visual-brief/case-study/en.html) · [阅读 Skill](skills/visual-brief/SKILL.md) · [English README](README.md) · [MIT](LICENSE)
+[英文案例](https://joeeeeey.github.io/visual-brief/case-study/en.html) · [阅读 Skill](skills/visual-brief/SKILL.md) · [English README](README.md) · [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE)
